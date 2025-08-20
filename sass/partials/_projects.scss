@@ -1,0 +1,122 @@
+#section-projects {
+    padding-top: 15rem;
+}
+
+.projects {
+    display: flex;
+    gap: 4rem;
+    max-width: 90%;
+    margin: 3rem auto;
+
+    &_box {
+        flex: 1 1 25%;
+        border: 0.1rem solid $color-black;
+        border-radius: 1.5rem;
+        padding: 1.8rem;
+        background-color: #f4f9fb;
+        box-shadow: 0 0.6rem 1.6rem rgba(169, 209, 198, 0.15);
+
+    }
+
+    &_img {
+        width: 100%;
+        border-radius: 0.7rem;
+    }
+
+    &_info {
+        padding: 1.3rem;
+    }
+
+    &_category {
+        display: block;
+        font-size: 1.4rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        margin-bottom: 0.5rem;
+        color: #1976d2;
+    }
+
+    &_heading-tertiary {
+        font-size: 1.9rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        color: #2d3748;
+    }
+
+    &_list {
+        display: flex;
+        gap: 0.8rem;
+        text-transform: uppercase;             
+        padding-left: 1.5rem;
+    }
+
+    &_item {
+        font-size: 1.3rem;
+        font-weight: 700;
+        padding: 0.1rem 0.7rem;
+        color: #2a4365;
+    }
+
+    &_react {
+        background-color: #bee3f8;
+    }
+
+    &_node {
+        background-color: #c6f6d5;
+    }
+
+    &_sql {
+        background-color: #fff9c4;
+    }
+
+    &_html {
+        background-color: #ffab91;
+    }
+
+    &_css {
+        background-color: #90caf9;
+    }
+
+    &_sass {
+        background-color: #f8bbd0;
+    }
+
+    &_mongo {
+        background-color: #81c784;
+    }
+
+    &_php {
+        background-color: #e9d8fd;
+    }
+
+    &_para {
+        font-size: 1.6rem;
+        line-height: 1.7;
+        padding: 1.5rem;
+        color: $color-text;
+    }
+
+    &_center-link {
+        display: flex;
+        justify-content: center;
+    }
+
+    &_link:link,
+    &_link:visited {
+        font-size: 1.6rem;
+        font-weight: 400;
+        display: inline-block;
+        padding: 0.5rem 1rem;
+        background-color: $color-white;
+        color: #1976d2;
+        border: 0.1rem solid currentColor;
+        transition: all 0.4s;                        
+    }
+
+    &_link:hover,
+    &_link:active {
+        background-color: #e0f2fe;
+        color: #1e40af;
+        box-shadow: 0 0.2rem 0.8rem rgba(59, 130, 246, 0.15);
+    }
+}

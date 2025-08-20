@@ -1,0 +1,103 @@
+#section-testimonials {
+    padding: 15rem 0;
+}
+
+.testimonials {
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 12rem;
+    row-gap: 9rem;
+    max-width: 80%;
+    margin: 10rem auto;
+    
+
+    &_box {
+        display: flex;
+        align-items: center;
+        gap: 3rem;
+        background-color: #f7f7f7;
+        transition: all 0.5s;
+        transform: skewY(-5deg);
+        padding: 5rem;
+        position: relative;
+
+        &:hover figcaption {
+            transform: translate(-50%, -50%);
+            opacity: 1;
+        }
+
+        &:hover img {
+            transform: translateX(-5rem) scale(1.1);
+            filter: blur(0.3rem) brightness(80%);
+        }
+    }
+
+    &_img-box {
+        width: 15rem;
+        height: 15rem;
+        clip-path: circle(50%);
+        transform: skewY(5deg);
+        position: relative;
+    }
+
+    &_img {
+        height: 100%;
+        transform: translate(-6rem) scale(1.2);
+        transition: all 0.5s;
+    }
+
+    &_caption {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, 25%);
+        text-align: center;
+        text-transform: uppercase;
+        opacity: 0;
+        color: $color-white;
+        font-size: 1.6rem;
+        transition: all 0.4s;
+    }
+
+    &_text-box {
+        transform: skewY(5deg);
+    }
+
+    &_heading-tertiary {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+        color: $color-heading-tertiary;
+    }
+
+    &_quote {
+        font-size: 1.6rem;
+        line-height: 1.6;
+        color: $color-text;
+    }
+
+    &_raiting-box {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 3rem;
+        margin-top: 3.5rem;
+    }
+
+    &_star-box {
+        & > :not(:last-child) {
+            margin-right: 0.5rem;
+        }
+    }
+
+    &_icon {
+        font-size: 1.4rem;
+        color: #ff951f;
+    }
+
+    &_name {
+        font-size: 1.5rem;
+        font-weight: 300;
+        color: $color-text;
+    }
+}

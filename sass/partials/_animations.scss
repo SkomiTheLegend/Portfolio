@@ -1,0 +1,68 @@
+@keyframes textPrimary {
+    0% {
+        opacity: 0;
+        transform: translateX(-9rem);
+    }
+
+    70% {
+        transform: translateX(2rem);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes textSecondary {
+    0% {
+        opacity: 0;
+        transform: translateX(9rem);
+    }
+
+    70% {
+        transform: translateX(-2rem);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes btnDown {
+    0% {
+        opacity: 0;
+        transform: translateY(3rem);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes arrowAppear {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes arrowLoop {
+    0% {
+        transform: translateY(-2.5rem);
+    }
+
+    50% {
+        transform: translateY(1rem);
+    }
+
+    100% {
+        transform: translateY(-2.5rem);
+    }
+}

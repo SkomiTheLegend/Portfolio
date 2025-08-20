@@ -1,0 +1,178 @@
+.header {
+    height: 95vh;
+    background-image: linear-gradient(to bottom, rgba($color-primary-dark, 0.86), rgba($color-primary-dark, 0.86)), url('../img/green-background.jpg');
+    background-size: cover;
+    clip-path: polygon(50% 0%, 103% -7%, 100% 38%, 106% 103%, 75% 88%, 49% 98%, 24% 89%, -14% 106%, 0% 35%, -21% -19%);
+
+    &_box {
+        @include d-flex-sb;
+        padding: 5rem 0;
+        min-height: 7rem;
+        max-width: 80%;
+        margin: 0 auto;
+    }
+
+    &_logo {
+        width: 35%;
+    }
+}
+
+.navigation {
+    
+    &_list {
+        display: flex;
+        align-items: center;
+        gap: 5rem;
+        font-size: 2.2rem;
+        font-weight: 600;
+        transition: all 0.5s;
+        width: 40%;
+
+        & > li {
+            padding: 1.4rem 0; 
+            transition: all 0.5s;
+        }
+
+        & > li:not(:last-child) {
+            .navigation_link {
+                &:hover,
+                &:active {
+                    color: $color-secondary-dark;
+                }
+            }
+        }
+
+        & > :last-child {
+            background-color: $color-secondary-light;
+            border-radius: 1.5rem;
+            text-align: center;
+            padding: 1.4rem 1.4rem;
+
+            &:hover {
+                background-color: $color-secondary-dark;
+                cursor: pointer;
+            }
+        }
+    }
+
+    &_link {
+        &:link, 
+        &:visited {
+            color: $color-white;
+            font-weight: 500;
+            transition: all 0.5s;
+        }
+    }
+}
+
+
+.header_central-box {
+    max-width: 60%;
+    margin: 10rem auto;
+    text-align: center;
+
+    .heading-primary {
+        color: $color-white;
+        margin-bottom: 5rem;
+        
+        &_text--primary {
+            display: block;
+            font-size: 5rem;
+            font-weight: 700;
+            letter-spacing: 0.5rem;
+            margin-bottom: 4rem;
+            animation: textPrimary 1s ease-out;
+
+            &::before {
+                content: "<h1>";
+                color: $color-secondary-light;
+            }
+
+            &::after {
+                content: "</h1>";
+                color: $color-secondary-light;
+            }
+        }
+
+        &_text--secondary {
+            display: block;
+            font-size: 3.5rem;
+            font-weight: 600;
+            letter-spacing: 0.5rem;
+            animation: textSecondary 1s ease-out;
+
+            &::before {
+                content: "<p>";
+                color: $color-secondary-light;
+            }
+
+            &::after {
+                content: "</p>";
+                color: $color-secondary-light;
+            }
+            
+        }
+    }
+}
+
+.btn {
+    animation: btnDown 0.5s ease-out 0.7s;
+    animation-fill-mode: backwards;
+
+    &:link,
+    &:visited {
+        display: inline-block;
+        padding: 2rem 5rem;
+        background-color: $color-secondary-light;
+        color: $color-white;
+        font-size: 2rem;
+        position: relative;
+        border: none;
+        border-radius: 10rem;
+        transition: all 0.5s;
+        cursor: pointer;
+    }
+
+    &:hover {
+        transform: translateY(-0.8rem);
+        box-shadow: 0 2rem 3rem rgba($color-black, 0.35);
+    }
+
+    &:active {
+        transform: translateY(0.4rem);
+        box-shadow: 0 1rem 1.5rem rgba($color-black, 0.35);
+    }
+
+    &::after {
+        content: "";
+        display: inline-block;
+        width: 100%;
+        height: 100%;
+        background-color: $color-secondary-light;
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: -1;
+        transition: all 0.5s;
+        border-radius: 10rem;
+    }
+
+    &:hover::after {
+        transform: scaleX(1.6) scaleY(1.7);
+        opacity: 0;
+    }
+}
+
+.arrow-box {
+    margin-top: 7.5rem;
+    animation: arrowAppear 2s ease-out, btnDown 0.5s ease-out 0.7s;
+    animation-fill-mode: backwards;
+
+
+    .arrow {
+        font-size: 6rem;
+        color: $color-white;
+        text-shadow: 0.3rem 0.3rem 0.3rem $color-black;
+        animation: arrowLoop 2s infinite;
+    }
+}  

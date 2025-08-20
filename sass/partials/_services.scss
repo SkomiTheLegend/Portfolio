@@ -1,0 +1,40 @@
+#section-services {
+    padding-top: 8rem;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 6rem;
+    row-gap: 4rem;
+    background-image: linear-gradient(to bottom, rgba($color-primary-dark, 0.8), rgba($color-primary-dark, 0.8)), url('../img/green-background.jpg');
+    background-size: cover;
+    transform: skewY(-5deg);
+    padding: 10rem;
+
+    &_box {
+        transform: skewY(5deg);
+        padding: 4rem 3rem;
+        text-align: center;
+        background-color: #f4f9fb;
+        border-radius: 0.5rem;
+    }
+
+    &_icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        display: inline-block;
+    }
+
+    &_heading-tertiary {
+        font-size: 2.5rem;
+        margin-bottom: 2rem;
+        color: $color-heading-tertiary;
+    }
+
+    &_para {
+        font-size: 1.6rem;
+        line-height: 1.8;
+        color: $color-text;
+    }
+}

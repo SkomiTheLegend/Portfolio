@@ -1,0 +1,368 @@
+@media (max-width: 1500px) {
+  .navigation_list {
+    gap: 3rem;
+  }
+  .header_central-box {
+    max-width: 80%;
+  }
+  .about {
+    max-width: 90%;
+  }
+  .services {
+    padding: 6rem;
+  }
+  .projects {
+    max-width: 95%;
+    gap: 2rem;
+  }
+  .testimonials {
+    max-width: 90%;
+    -moz-column-gap: 9rem;
+         column-gap: 9rem;
+    row-gap: 7rem;
+  }
+  .contact {
+    max-width: 90%;
+  }
+}
+@media (max-width: 1310px) {
+  html {
+    font-size: 56.25%;
+  }
+}
+@media (max-width: 1164px) {
+  .navigation_list {
+    gap: 2rem;
+    font-size: 1.8rem;
+  }
+  .header_central-box {
+    max-width: 80%;
+  }
+  .header_central-box .heading-primary_text--primary {
+    font-size: 4rem;
+  }
+  .header_central-box .heading-primary_text--secondary {
+    font-size: 2.8rem;
+  }
+  .btn:link, .btn:visited {
+    font-size: 1.8rem;
+  }
+  .arrow-box .arrow {
+    font-size: 5rem;
+  }
+  .about {
+    max-width: 95%;
+    padding: 4rem 6rem;
+  }
+  .about_heading-tertiary {
+    font-size: 2.8rem;
+  }
+  .about_para {
+    font-size: 1.8rem;
+  }
+  .about_heading-quaternary {
+    font-size: 1.8rem;
+  }
+  .about_info {
+    font-size: 1.6rem;
+  }
+  .services {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+  }
+  .projects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    gap: 6rem;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+  .projects_para {
+    font-size: 1.8rem;
+  }
+  .projects_box {
+    width: 70%;
+  }
+  .projects_box1 {
+    justify-self: right;
+  }
+  .projects_box2 {
+    justify-self: left;
+  }
+  .projects_box3 {
+    justify-self: right;
+  }
+  .projects_box4 {
+    justify-self: left;
+  }
+  .testimonials {
+    max-width: 95%;
+    -moz-column-gap: 3rem;
+         column-gap: 3rem;
+    row-gap: 4.5rem;
+  }
+  .testimonials_box {
+    padding: 3.9rem;
+  }
+  .contact_text-box {
+    font-size: 2.1rem;
+  }
+}
+@media (max-width: 980px) {
+  .header_logo {
+    width: 25%;
+    justify-self: center;
+  }
+  .header_logo-box {
+    display: flex;
+    justify-content: center;
+  }
+  .header_box {
+    flex-direction: column;
+    gap: 3rem;
+  }
+  .header_central-box {
+    margin: 8rem auto;
+    max-width: 90%;
+  }
+  .about {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding: 0 5.5rem 4rem 5.5rem;
+  }
+  .about_img-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .about_img {
+    width: 70%;
+  }
+  .about_info-container {
+    width: 80%;
+    margin: 0 auto;
+    justify-content: space-evenly;
+  }
+  .projects {
+    gap: 4rem;
+  }
+  .projects_category {
+    font-size: 1.3rem;
+  }
+  .projects_heading-tertiary {
+    font-size: 1.8rem;
+  }
+  .projects_item {
+    font-size: 1.2rem;
+  }
+  .projects_para {
+    font-size: 1.55rem;
+    padding: 1.3rem 1rem;
+  }
+  .testimonials_box {
+    padding: 2.1rem;
+  }
+  .testimonials_img-box {
+    width: 11.9rem;
+    height: 11.9rem;
+  }
+  .testimonials_heading-tertiary {
+    font-size: 1.8rem;
+  }
+  .testimonials_quote {
+    font-size: 1.45rem;
+  }
+  .testimonials_name {
+    font-size: 1.3rem;
+  }
+  .testimonials_icon {
+    font-size: 1rem;
+  }
+  .contact {
+    max-width: 95%;
+  }
+  .contact_text-box {
+    font-size: 1.9rem;
+  }
+  .footer_item {
+    font-size: 3rem;
+  }
+  .footer_link:link:not(:last-child), .footer_link:visited:not(:last-child) {
+    margin-right: 2rem;
+  }
+}
+@media (max-width: 780px) {
+  .header_central-box {
+    max-width: 100%;
+  }
+  .header_central-box .heading-primary_text--primary {
+    font-size: 3.4rem;
+  }
+  .header_central-box .heading-primary_text--secondary {
+    font-size: 2.3rem;
+  }
+  .btn:link, .btn:visited {
+    font-size: 1.7rem;
+    padding: 1.5rem 3rem;
+  }
+  .arrow-box .arrow {
+    font-size: 4.5rem;
+  }
+  .about {
+    padding: 0 3.5rem 2rem 3.5rem;
+  }
+  .about_img {
+    width: 60%;
+  }
+  .about_info-container {
+    width: 95%;
+  }
+  .services {
+    grid-template-columns: 1fr;
+  }
+  .projects {
+    grid-template-columns: 1fr;
+  }
+  .projects_box {
+    justify-self: center;
+  }
+  .testimonials {
+    grid-template-columns: 1fr;
+  }
+  .testimonials_box {
+    padding: 3rem 2.1rem;
+  }
+  .contact {
+    flex-direction: column;
+    gap: 5rem;
+    align-items: center;
+  }
+  .contact_text-box {
+    align-self: center;
+  }
+  .contact_text-box > *:not(:last-of-type) {
+    margin-bottom: 3rem;
+  }
+  .contact_form-box {
+    width: 70%;
+  }
+  .footer_para {
+    font-size: 1.5rem;
+  }
+  .footer_link:link, .footer_link:visited {
+    font-size: 2.6rem;
+  }
+  .footer_link:link:not(:last-child), .footer_link:visited:not(:last-child) {
+    margin-right: 1rem;
+  }
+}
+@media (max-width: 575px) {
+  .heading-secondary {
+    font-size: 3.4rem;
+  }
+  .header_logo {
+    width: 40%;
+  }
+  .header_central-box {
+    margin: 2rem auto;
+  }
+  .header_central-box .arrow-box {
+    margin-top: 5rem;
+  }
+  .header_central-box .heading-primary_text--primary {
+    font-size: 3.2rem;
+    letter-spacing: 0;
+    margin-bottom: 2rem;
+  }
+  .header_central-box .heading-primary_text--secondary {
+    font-size: 2.2rem;
+    letter-spacing: 0;
+  }
+  .navigation {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  .navigation_list {
+    flex-direction: column;
+    gap: 0;
+  }
+  .navigation_list > :last-child {
+    background-color: none;
+  }
+  .navigation_list > :last-child:hover {
+    background-color: none;
+  }
+  .navigation_list > li {
+    padding: 0.5rem 0;
+    background-color: none;
+  }
+  .about {
+    max-width: 100%;
+  }
+  .about_info-container {
+    flex-direction: column;
+  }
+  .about_line {
+    width: 15rem;
+    height: 0.3rem;
+    margin: 3rem auto;
+  }
+  .services_icon {
+    font-size: 2.3rem;
+  }
+  .services_heading-tertiary {
+    font-size: 2rem;
+  }
+  .services_para {
+    font-size: 1.55rem;
+  }
+  .footer {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
+@media (max-width: 398px) {
+  .header_central-box .heading-primary_text--primary {
+    font-size: 2.7rem;
+  }
+  .header_central-box .heading-primary_text--secondary {
+    font-size: 1.6rem;
+  }
+  .btn:link, .btn:visited {
+    font-size: 1.5rem;
+    padding: 1.2rem 2.4rem;
+  }
+  .services_icon {
+    font-size: 2rem;
+  }
+  .services_heading-tertiary {
+    font-size: 1.8rem;
+  }
+  .services_para {
+    font-size: 1.4rem;
+    text-align: left;
+  }
+  .testimonials_quote {
+    font-size: 1.35rem;
+  }
+  .testimonials_icon {
+    font-size: 0.9rem;
+  }
+  .testimonials_name {
+    font-size: 1.1rem;
+  }
+  .testimonials_img-box {
+    width: 10rem;
+    height: 10rem;
+  }
+  .contact_text-box {
+    font-size: 1.6rem;
+  }
+  .footer_para {
+    font-size: 1.4rem;
+  }
+}

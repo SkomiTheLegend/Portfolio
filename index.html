@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover portfolio of dedicated web developer who craft modern, responsive websites and stunning web applications using front-end and back-end technologies."/>
+    <meta name="keywords" content="HTML, CSS, SASS, ReactJS, NodeJS, MySQL, Website, Frontend, Backend, Developer"/>
+    <meta name="author" content="Ivan Mišković"/>
+
+    <script src="https://kit.fontawesome.com/200eae9822.js" crossorigin="anonymous"></script>
+
+    <link rel="shortcut icon" href="img/icon.ico">   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css"/>
+    <link rel="stylesheet" href="css/responsive.css"/>
+    
+    <title>Portfolio</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header_box">
+            <div class="header_logo-box">
+                <img src="img/logo.png" alt="Logo" class="header_logo">
+            </div>
+
+            <nav class="navigation">
+                <ul class="navigation_list">
+                    <li class="navigation_item">
+                        <a href="#section-about" class="navigation_link">About</a>
+                    </li>
+
+                    <li class="navigation_item">
+                        <a href="#section-services" class="navigation_link">Services</a>
+                    </li>
+
+                    <li class="navigation_item">
+                        <a href="#section-projects" class="navigation_link">Projects</a>
+                    </li>
+
+                    <li class="navigation_item">
+                        <a href="#section-testimonials" class="navigation_link">Testimonials</a>
+                    </li>
+
+                    <li class="navigation_item">
+                        <a href="#section-contact" class="navigation_link">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header_central-box">
+            <h1 class="heading-primary">
+                <span class="heading-primary__text heading-primary_text--primary">Hello, I'm Ivan</span>
+                <span class="heading-primary__text heading-primary_text--secondary">Frontend & Backend Developer</span>
+            </h1>
+
+            <a href="#section-projects" class="btn">See my projects</a>
+
+            <div class="arrow-box">
+                <i class="arrow fa-solid fa-arrow-down"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <section id="section-about">
+            <div class="heading-secondary-box">
+                <h2 class="heading-secondary">About</h2>
+            </div>
+
+            <div class="about">
+                <div class="about_img-box">
+                    <img src="img/author.jpg" alt="Author" class="about_img">
+                </div>
+
+                <div class="about_text-box">
+                    <h3 class="about_heading-tertiary">Who am I?</h3>
+                    <p class="about_para">Web developer specialized in creating functional, responsive and visually appealing websites of any topic. From simple landing pages to full-stack applications, I focus on delivering solutions that are fast, reliable and tailored to your needs.</p>
+                    <div class="about_info-container">
+                        <div class="about_info-box">
+                            <div class="about_info-item">
+                                <h4 class="about_heading-quaternary">Full name:</h4>
+                                <p class="about_info">Ivan Mišković</p>
+                            </div>
+
+                            <div class="about_info-item">
+                                <h4 class="about_heading-quaternary">Age:</h4>
+                                <p class="about_info">22</p>
+                            </div>
+
+                            <div class="about_info-item">
+                                <h4 class="about_heading-quaternary">University:</h4>
+                                <p class="about_info">ICT</p>
+                            </div>
+
+                            <div class="about_info-item">
+                                <h4 class="about_heading-quaternary">High School:</h4>
+                                <p class="about_info">Grammar School Zrenjanin</p>
+                            </div>
+                        </div>
+
+                        <hr class="about_line">
+
+                        <div class="about_info-box">
+                            <div class="about_info-item">
+                                <h4 class="about_heading-quaternary">Experience:</h4>
+                                <p class="about_info">3+ years</p>
+                            </div>
+
+                            <div class="about_info-item">
+                                <h4 class="about_heading-quaternary">Email:</h4>
+                                <p class="about_info">ivan.miskovic.104.23@ict.edu.rs</p>
+                            </div>
+
+                            <div class="about_info-item">
+                                <h4 class="about_heading-quaternary">Phone:</h4>
+                                <p class="about_info">+381 65 888 333</p>
+                            </div>
+
+                            <div class="about_info-item">
+                                <h4 class="about_heading-quaternary">Index:</h4>
+                                <p class="about_info">104/23</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="section-services">
+            <div class="heading-secondary-box">
+                <h2 class="heading-secondary">Services</h2>
+            </div>
+
+            <div class="services">
+                <div class="services_box">
+                    <i class="services_icon fa-solid fa-desktop"></i>
+                    <h3 class="services_heading-tertiary">Frontend Development</h3>
+                    <p class="services_para">A front-end developer creates the visible and interactive parts of a website or web application by using technologies such as HTML, CSS and JavaScript, which enable users to have overall great experience and use websites & applications to their full potentional.</p>
+                </div>
+
+                <div class="services_box">
+                    <i class="services_icon fa-solid fa-server"></i>
+                    <h3 class="services_heading-tertiary">Backend Development</h3>
+                    <p class="services_para">A back-end developer build and maintains server-side of a website or application. It involves working with databases, server logic and APIs to handle requests and deliver data to users. Examples of languages used for that process are: PHP, Python, Node.js etc</p>
+                </div>
+
+                <div class="services_box">
+                    <i class="services_icon fa-solid fa-database"></i>
+                    <h3 class="services_heading-tertiary">Database Managment</h3>
+                    <p class="services_para">Process of storing, organizing and maintaining data in databases to ensure its accuracy, security and accessibility. It involves tasks such as data backup, creation, design and managment of databases that support the needs of applications and businesses.</p>
+                </div>
+
+                <div class="services_box">
+                    <i class="services_icon fa-solid fa-paintbrush"></i>
+                    <h3 class="services_heading-tertiary">UI/UX Design</h3>
+                    <p class="services_para">User interface design is process of designing the visual elements and interactive components of a product or website that users engage with. It focuses on the layout, colors, fonts and overall aesthetic to create an intuitive and visually more appealing experience.</p>
+                </div>
+
+                <div class="services_box">
+                    <i class="services_icon fa-solid fa-magnifying-glass"></i>
+                    <h3 class="services_heading-tertiary">SEO Optimization</h3>
+                    <p class="services_para">Process of improving a website's visibility in search engine results by optimizing its content, structure and technical aspects. The goal is to improve search engine rankings by making websites more accessible and more relevant to both search engines and users.</p>
+                </div>
+
+                <div class="services_box">
+                    <i class="services_icon fa-solid fa-code"></i>
+                    <h3 class="services_heading-tertiary">Code Maintenance</h3>
+                    <p class="services_para">Process of regularly updating and improving the code of website to ensure it remains efficient, bug-free, and compatible with new technologies. It includes tasks like fixing bugs, refactoring code, and adding new features while keeping the system stable and secure.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="section-projects">
+            <div class="heading-secondary-box">
+                <h2 class="heading-secondary">Projects</h2>
+            </div>
+            <div class="projects">
+                <div class="projects_box projects_box1">
+                    <img src="img/projects-1.jpg" alt="Project #1" class="projects_img">
+                    <div class="projects_info">
+                        <span class="projects_category">Web App</span>
+                        <h3 class="projects_heading-tertiary">Non Stop Fitness</h3>
+                    </div>
+                    <ul class="projects_list">
+                        <li class="projects_item projects_react">ReactJS</li>
+                        <li class="projects_item projects_node">NodeJS</li>
+                        <li class="projects_item projects_sql">MySQL</li>
+                    </ul>
+                    <p class="projects_para">A web application where you can purchase membership fee which suits your needs. Site also shows pictures of the gym, plus if you have some question you can ask it via website.</p>
+                    <div class="projects_center-link">
+                        <a href="https://nonstopfitness.rs/" class="projects_link" target="_blank">View app</a>
+                    </div>
+                    
+                </div>
+
+                <div class="projects_box projects_box2">
+                    <img src="img/projects-2.jpg" alt="Project #2" class="projects_img">
+                    <div class="projects_info">
+                        <span class="projects_category">Website</span>
+                        <h3 class="projects_heading-tertiary">Portfolio</h3>
+                    </div>
+                    <ul class="projects_list">
+                        <li class="projects_item projects_html">HTML</li>
+                        <li class="projects_item projects_css">CSS</li>
+                        <li class="projects_item projects_sass">SASS</li>
+                    </ul>
+                    <p class="projects_para">A website which I use to represent my knowledge of programming skills. It contains some of my projects, plus some general information about my work, and what i'm capable of.</p>
+                    <div class="projects_center-link">
+                        <a href="#" class="projects_link">View site</a>
+                    </div>
+                    
+                </div>
+
+                <div class="projects_box projects_box3">
+                    <img src="img/projects-3.jpg" alt="Project #3" class="projects_img">
+                    <div class="projects_info">
+                        <span class="projects_category">Website</span>
+                        <h3 class="projects_heading-tertiary">Burrito Madre</h3>
+                    </div>
+                    <ul class="projects_list">
+                        <li class="projects_item projects_react">ReactJS</li>
+                        <li class="projects_item projects_php">PHP</li>
+                        <li class="projects_item projects_mongo">MongoDB</li>
+                    </ul>
+                    <p class="projects_para">A website where you can see all kind of mexican food like: burrito, tacos, spicy sauces, great combination of salads etc. You can also make orders, and get food right to your address.</p>
+                    <div class="projects_center-link">
+                        <a href="https://www.burritomadre.com/" class="projects_link" target="_blank">View site</a>
+                    </div>
+                </div>
+
+                <div class="projects_box projects_box4">
+                    <img src="img/projects-4.jpg" alt="Project #4" class="projects_img">
+                    <div class="projects_info">
+                        <span class="projects_category">Website</span>
+                        <h3 class="projects_heading-tertiary">Asos</h3>
+                    </div>
+                    <ul class="projects_list">
+                        <li class="projects_item projects_react">ReactJS</li>
+                        <li class="projects_item projects_node">NodeJS</li>
+                        <li class="projects_item projects_sql">MySQL</li>
+                    </ul>
+                    <p class="projects_para">A website used to showcase and sell fashion products for men and women. It offers a wide selection of clothing, with worldwide shipping, meaning that you can order from any country.</p>
+                    <div class="projects_center-link">
+                        <a href="https://www.asos.com/" class="projects_link" target="_blank">View site</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="section-testimonials">
+            <div class="heading-secondary-box">
+                <h2 class="heading-secondary">Testimonials</h2>
+            </div>
+            <div class="testimonials">
+                <div class="testimonials_box">
+                    <figure class="testimonials_img-box">
+                        <img src="img/testimonials-1.png" alt="Jack Smith" class="testimonials_img">
+                        <figcaption class="testimonials_caption">Jack Smith</figcaption>
+                    </figure>
+                    <figure class="testimonials_text-box">
+                        <h3 class="testimonials_heading-tertiary">"Great problem solving skills"</h3>
+                        <blockquote class="testimonials_quote">I really enjoyed working with Ivan, he was solving problems so quickly that i thought that he is some sort of magician :D The final result looked amazing and worked perfectly, wish him all the best he is such a great guy!</blockquote>
+                        <div class="testimonials_raiting-box">
+                            <div class="testimonials_star-box">
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonials_name">&ndash; Jack Smith</p>
+                        </div>
+                    </figure>
+                </div>
+
+                <div class="testimonials_box">
+                    <figure class="testimonials_img-box">
+                        <img src="img/testimonials-2.png" alt="Ryan Shaw" class="testimonials_img">
+                        <figcaption class="testimonials_caption">Ryan Shaw</figcaption>
+                    </figure>
+                    <figure class="testimonials_text-box">
+                        <h3 class="testimonials_heading-tertiary">"Reliable and talented developer"</h3>
+                        <blockquote class="testimonials_quote">Communication with Ivan was smooth and professional. He delivered exactly what i needed and even added helpful suggestions. The only downside was a bit slow pace of work in my opinion, but quality surpassed it.</blockquote>
+                        <div class="testimonials_raiting-box">
+                            <div class="testimonials_star-box">
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <p class="testimonials_name">&ndash; Ryan Shaw</p>
+                        </div>
+                    </figure>
+                </div>
+
+                <div class="testimonials_box">
+                    <figure class="testimonials_img-box">
+                        <img src="img/testimonials-3.png" alt="Oliver Ross" class="testimonials_img">
+                        <figcaption class="testimonials_caption">Oliver Ross</figcaption>
+                    </figure>
+                    <figure class="testimonials_text-box">
+                        <h3 class="testimonials_heading-tertiary">"My site runs rather smoothly"</h3>
+                        <blockquote class="testimonials_quote">The site is fast, responsive and looks fantastic. Ivan took care of all the details and made sure that everything worked across all devices. A bit overpriced for what i needed but overall he did a solid job, definitely superb developer.</blockquote>
+                        <div class="testimonials_raiting-box">
+                            <div class="testimonials_star-box">
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <p class="testimonials_name">&ndash; Oliver Ross</p>
+                        </div>
+                    </figure>
+                </div>
+
+                <div class="testimonials_box">
+                    <figure class="testimonials_img-box">
+                        <img src="img/testimonials-4.png" alt="Mia Adams" class="testimonials_img">
+                        <figcaption class="testimonials_caption">Mia Adams</figcaption>
+                    </figure>
+                    <figure class="testimonials_text-box">
+                        <h3 class="testimonials_heading-tertiary">"He truly understood what i wanted"</h3>
+                        <blockquote class="testimonials_quote">From start to finish everything was easy. Ivan listened carefully, gave great feedback and turned my idea into a fully functional and beautiful website. Great developer and amazing person, all recommendations for him!</blockquote>
+                        <div class="testimonials_raiting-box">
+                            <div class="testimonials_star-box">
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                                <i class="testimonials_icon fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonials_name">&ndash; Mia Adams</p>
+                        </div>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="section-contact">
+
+            <div class="contact_video-box">
+                <video class="contact_video" autoplay loop muted>
+                    <source src="img/laptop-video.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="heading-secondary-box">
+                <h2 class="heading-secondary">Contact</h2>
+            </div>
+
+            <div class="contact">
+                <div class="contact_form-box">
+                    <form action="contact.php" method="POST" class="contact_form" id="contactForm">
+                        <input type="text" name="full-name" id="full-name" placeholder="Full Name" class="contact_input">
+                        <input type="tel" name="phone" id="phone" placeholder="Phone Number" class="contact_input">
+                        <input type="email" name="mail" id="mail" class="contact_input" placeholder="Email Address">
+                        <textarea name="message" id="message" rows="9" placeholder="Enter your message..." class="contact_message"></textarea>
+                        <input type="submit" name="send" id="send" value="Send" class="contact_input">
+                    </form>
+                </div>
+
+                <div class="contact_text-box">
+                    <div class="contact_info">
+                        <i class="contact_icon fa-solid fa-phone"></i>
+                        <p class="contact_para">+381 65 888 333</p>
+                    </div>
+
+                    <div class="contact_info">
+                        <i class="contact_icon fa-solid fa-envelope"></i>
+                        <p class="contact_para">miskovic.development@gmail.com</p>
+                    </div>
+
+                    <div class="contact_info">
+                        <i class="contact_icon fa-solid fa-phone"></i>
+                        <p class="contact_para">Jug Bogdana 7, Zrenjanin</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer_item">
+            <a href="https://github.com/SkomiTheLegend/Portfolio/tree/main/sass" class="footer_link" target="_blank">
+                <i class="footer_icon fa-brands fa-sass"></i>
+            </a>
+            <a href="sass/responsive.scss" class="footer_link" target="_blank">
+                <i class="footer_icon fa-solid fa-file-code"></i>
+            </a>
+        </div>
+
+        <div class="footer_item">
+            <p class="footer_para">Copyright &copy; 2025 by Ivan Miskovic. All rights reserved.</p>
+        </div>
+
+        <div class="footer_item">
+            <a href="sitemap.xml" class="footer_link" target="_blank">
+                <i class="footer_icon fa-solid fa-sitemap"></i>
+            </a>
+            <a href="https://github.com/SkomiTheLegend" class="footer_link" target="_blank">
+                <i class="footer_icon fa-brands fa-github"></i>
+            </a>
+        </div>
+    </footer>
+</body>
+</html>
